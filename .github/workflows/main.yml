@@ -1,0 +1,14 @@
+name: Hello World Workflow
+
+on: [push]   # Trigger: runs when code is pushed
+
+jobs:
+  build:
+    runs-on: ubuntu-latest   # VM environment
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3   # Pulls repo into VM
+
+      - name: Print message
+        run: echo "🚀 Hello, GitHub Actions is working!"
